@@ -1,0 +1,18 @@
+/* Enter your custom styles here */
+/* Defining a CSS variable */
+:root {
+    --deafault-color: #0040b0;
+}
+
+.sapMPageHeader .custom-header--default .sapMTitle{
+    color: var(--deafault-color);
+}
+#content .sapMPageFooter .custom-footer--default{
+    background-color: var(--deafault-color);
+}
+.sapMDialog.custom-dialog--default .sapMHeader-CTX{
+    background-color: var(--deafault-color);
+}
+.sapMDialog.custom-dialog--default .sapMHeader-CTX .sapMTitle{
+    color: #fff;
+}

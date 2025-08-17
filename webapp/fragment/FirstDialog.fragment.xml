@@ -1,0 +1,16 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Dialog
+        class="sapUiResponsiveMargin custom-dialog--default"
+        title="{i18n>dialog.first.title}"
+        type="Message"
+        contentWidth="300px">
+        <content>
+            <Text text="{i18n>dialog.first.text}"/>
+        </content>
+        <beginButton>
+            <Button text="{i18n>dialog.close}" press="onBtnCloseDialog"/>
+        </beginButton>
+    </Dialog>
+</core:FragmentDefinition>

@@ -1,0 +1,59 @@
+<mvc:View controllerName="com.ui5.trng.sapui5bootcampactivity08.controller.Details"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core">
+    <Page id="pageDetails"
+        floatingFooter="true">
+        <customHeader>
+            <core:Fragment fragmentName="com.ui5.trng.sapui5bootcampactivity08.fragment.Header" type="XML" />
+        </customHeader>
+        <content>
+            <Panel width="auto" class="sapUiResponsiveMargin">
+                <headerToolbar>
+                    <OverflowToolbar>
+                        <Title text="{i18n>employeeDetails.title}"/>
+                    </OverflowToolbar>
+                </headerToolbar>
+                <content>
+                    <VBox class="sapUiSmallMargin">
+                        <f:SimpleForm id="employeeDetailsForm"
+                            editable="true"
+                            layout="ResponsiveGridLayout"
+                            labelSpanXL="4"
+                            labelSpanL="4"
+                            labelSpanM="4"
+                            labelSpanS="12"
+                            adjustLabelSpan="false"
+                            emptySpanXL="4"
+                            emptySpanL="4"
+                            emptySpanM="4"
+                            emptySpanS="0"
+                            columnsXL="1"
+                            columnsL="1"
+                            columnsM="1"
+                            singleContainerFullSize="false" >
+                            <f:content>
+                                <Label text="{i18n>employeeDetails.firstName}" labelFor="inpFirstName"/>
+                                <Input id="inpFirstName" value="{FirstName}" enabled="false"/>
+                                <Label text="{i18n>employeeDetails.lastName}" labelFor="inpLastName"/>
+                                <Input id="inpLastName" value="{LastName}" enabled="false"/>
+                                <Label text="{i18n>employeeDetails.empTitle}" labelFor="inpTitle"/>
+                                <Input id="inpTitle" value="{Title}" enabled="false"/>
+                                <Label text="{i18n>employeeDetails.titleOfCourtesy}" labelFor="inpTitleOfCourtesy"/>
+                                <Input id="inpTitleOfCourtesy" value="{TitleOfCourtesy}" enabled="false"/>
+                                <Label text="{i18n>employeeDetails.hireDate}" labelFor="inpHireDate"/>
+                                <Input id="inpHireDate" value="{HireDate}" enabled="false"/>
+                                <Label text="{i18n>employeeDetails.country}" labelFor="inpCountry"/>
+                                <Input id="inpCountry" value="{Country}" enabled="false"/>
+                            </f:content>
+                        </f:SimpleForm>
+                    </VBox>
+                </content>
+            </Panel>
+        </content>
+        <footer>
+			<core:Fragment fragmentName="com.ui5.trng.sapui5bootcampactivity08.fragment.Footer" type="XML" />
+		</footer>
+    </Page>
+</mvc:View>

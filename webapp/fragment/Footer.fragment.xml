@@ -1,0 +1,9 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core">
+	<OverflowToolbar class="custom-footer--default">
+        <ToolbarSpacer/>
+        <Button text="{i18n>dialog.first}" type="Emphasized" press="onBtnPressFirstDialog"/>
+        <Button text="{i18n>dialog.second}" type="Emphasized" press="onBtnPressSecondDialog"/>
+    </OverflowToolbar>
+</core:FragmentDefinition>

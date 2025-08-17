@@ -1,0 +1,56 @@
+<mvc:View controllerName="com.ui5.trng.sapui5bootcampactivity08.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Page id="pageMain"
+        floatingFooter="true">
+        <customHeader>
+            <core:Fragment fragmentName="com.ui5.trng.sapui5bootcampactivity08.fragment.Header" type="XML" />
+        </customHeader>
+        <content>
+            <Panel width="auto" class="sapUiResponsiveMargin">
+                <headerToolbar>
+                    <OverflowToolbar>
+                        <Title text="{i18n>employeeList.title}"/>
+                    </OverflowToolbar>
+                </headerToolbar>
+                <content>
+                    <Table id="idEmployeesTable"
+                        inset="false"
+                        items="{
+                            path: '/Employees',
+                            sorter: {
+                                path: 'EmployeeID'
+                            }
+                        }">
+                        <columns>
+                            <Column
+                                width="30em">
+                                <Text text="{i18n>employeeList.empName}" />
+                            </Column>
+                            <Column>
+                                <Text text="{i18n>employeeList.empTitle}" />
+                            </Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem vAlign="Middle"
+                                type="Navigation"   
+                                press="_onListItemPress">
+                                <cells>
+                                    <ObjectIdentifier
+                                        title="{EmployeeID}"
+                                        text="{ parts: [ {path: 'FirstName'}, {path: 'LastName'} ] }" />
+                                    <Text
+                                        text="{Title}" />
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+                </content>
+            </Panel>
+        </content>
+        <footer>
+            <core:Fragment fragmentName="com.ui5.trng.sapui5bootcampactivity08.fragment.Footer" type="XML" />
+		</footer>
+    </Page>
+</mvc:View>

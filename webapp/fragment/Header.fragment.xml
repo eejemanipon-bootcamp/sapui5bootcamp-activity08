@@ -1,0 +1,12 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core">
+	<Bar class="custom-header--default">
+        <contentMiddle>
+            <Title text="{i18n>company.name}" />
+        </contentMiddle>
+        <contentRight>
+            <Label text="{i18n>header.description}"/>
+        </contentRight>
+    </Bar>
+</core:FragmentDefinition>
